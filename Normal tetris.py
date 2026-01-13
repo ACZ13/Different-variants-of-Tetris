@@ -8,7 +8,7 @@ BG = 156, 158, 166
 BLACK = 0, 0, 0
 SQUARE_COLOUR = 140, 152, 119
 WIN = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("Tetris")
+pygame.display.set_caption("Normal Tetris")
 block = []
 frames = 0
 speed = 48
