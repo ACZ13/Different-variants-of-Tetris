@@ -5,5 +5,6 @@
 • Tetris that all the blocks just fall to the lowest possible <br>
 • Tetris that you can make a 'T' shape if you put the blocks correctly in order <br>
 
-Demo for tetris T shape
+Demo for tetris T shape <br>
+
 ![tetris for github](https://github.com/user-attachments/assets/abfeceab-96d4-4689-9110-1e16ee9a639f)
