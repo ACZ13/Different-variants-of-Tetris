@@ -36,8 +36,8 @@ t = [[1, 1, 1],
      [0, 1, 0]]
 
 squares = []
-letters = []
-# change blocks that go down in order above
+letters = ['o']
+# change blocks that go down in order above(must have at least one letter)
 current_shape = []
 
 move = True
