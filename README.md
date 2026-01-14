@@ -1,4 +1,4 @@
-# Different-variants-of-Tetris-pygame
+# Different variants of Tetris pygame
 • Normal tetris <br>
 • Tetris that you choose wich block goes down in order <br>
 • Tetris that you always win <br>
@@ -7,6 +7,6 @@
 
 Demo for tetris T shape <br>
 
-![tetris for github](https://github.com/user-attachments/assets/abfeceab-96d4-4689-9110-1e16ee9a639f) <br>
+![demo of T shape](https://github.com/user-attachments/assets/30366183-8c82-40ad-a8b6-669c5975e287) <br>
 
-pls tell me if i have made any mistakes in the code.  <br>
+pls tell me if i have made any mistakes in the code. <br>
