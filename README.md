@@ -1,6 +1,6 @@
 # Different variants of Tetris pygame
 • Normal tetris <br>
-• Tetris that you choose wich block goes down in order <br>
+• Tetris that you choose which block goes down in order <br>
 • Tetris that you always win <br>
 • Tetris that all the blocks just fall to the lowest possible <br>
 • Tetris that you can make a 'T' shape if you put the blocks correctly in order <br>
