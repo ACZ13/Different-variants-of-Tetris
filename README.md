@@ -12,6 +12,6 @@ Demo for tetris T shape <br>
 
 Demo for tetris E shape <br>
 
-<img width="600" height="1067" alt="Tetris &#39;E&#39; gif compressed" src="https://github.com/user-attachments/assets/d9d7d41e-6b0c-469d-8c6c-df7b12016cdf" />
+<img width="300" height="533.5" alt="Demo for tetris E shape" src="https://github.com/user-attachments/assets/d9d7d41e-6b0c-469d-8c6c-df7b12016cdf" /> <br>
 
 pls tell me if i have made any mistakes in the code. <br>
